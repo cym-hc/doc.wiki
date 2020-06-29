@@ -98,7 +98,7 @@ PHP配置选项完整列表
 --disable-rpath　　禁止传递附加的运行时库搜索路径。
 --enable-libgcc　　激活显式 libgcc 连接。
 --enable-php-streams　　包含试验的 PHP 流。除非是测试源代码，否则不要使用！
---with-zlib-dir=<DIR>　　定义zlib 的安装路径。
+--with-zlib-dir=<DIR> 定义zlib 的安装路径。
 --with-aspell[=DIR]　　包含 ASPELL 支持。
 --with-ccvs[=DIR]　　包含 CCVS 支持。
 --with-cybercash[=DIR]　　包含 CyberCash 支持。DIR 是 CyberCash MCK 的安装目录。
